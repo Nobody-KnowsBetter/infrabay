@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+*.log
+
+# Local tool settings
+.claude/
+
+# Early drafts and photo-search results, not part of the current site
+/img
+/cands/
+/build.py
+/infrabay.html
+/pakkaghar.html
