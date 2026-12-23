@@ -41,6 +41,13 @@ cd intro
 python3 art.py
 ```
 
+## Deploy on Vercel
+
+1. In Vercel, choose **Add New > Project** and import this repository.
+2. Leave every setting as it is, including the root directory, and choose **Deploy**.
+
+`vercel.json` tells Vercel to serve the `site/` folder as it is, with no build step. If you change `intro/src/`, run the rebuild above and commit `site/intro.js` before you push.
+
 ## Saved data
 
 Inside a Claude artifact, registrations, hire requests and ratings use the artifact's shared database. Anywhere else, the site has no server and keeps data only in the visitor's own browser.
